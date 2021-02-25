@@ -5,4 +5,4 @@
 
 [controls]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Controls
 [install]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Installation
-[setup]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/
+[setup]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Setup-&-Configuration
