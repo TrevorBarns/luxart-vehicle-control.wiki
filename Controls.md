@@ -2,9 +2,9 @@
 **Variable / Line #:** Outlines where the control can be changed, a variable name means it would be located in SETTINGS.lua, otherwise it outlines a file and line number (as of v3.2.0 these may be out of date later).
 
 **Control Type:** 
-* **STATIC** uses hardcoded keys using CFX natives (IsControlJustPressed or similar) these are not changeable by end user. 
-* **RKM** (Registered Key Mapping) uses CFX native (RegisterKeyMapping) which can have default keys set by developer, and end user customization in GTA V Settings, at the _cost of controller support_, and more difficult to implement combo key.
-  * How RKMs work: https://cookbook.fivem.net/2020/01/06/using-the-new-console-key-bindings/ 
+* **STATIC** uses hardcoded keys using CFX natives [IsControlJustPressed](https://runtime.fivem.net/doc/natives/?_0x580417101DDB492F) (or similar) these are not changeable by end user. 
+* **RKM** (Registered Key Mapping) uses CFX native [RegisterKeyMapping](https://runtime.fivem.net/doc/natives/?_0xD7664FD1) which can have default keys set by developer, and end user customization in GTA V Settings, at the _cost of controller support_, and more difficult to implement combo key.
+  * How RKMs work: [Using The New Console Key Bindings - FiveM Cook Book](https://cookbook.fivem.net/2020/01/06/using-the-new-console-key-bindings/)
   * List of possible RKM keys: https://pastebin.com/u9ewvWWZ
 
 **Default Key:** Out-of-box setup default keyboard key.
