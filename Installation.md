@@ -1,6 +1,6 @@
 ## Resource Installation
 Installing for the first time: 
-1. Download the latest ~~stable~~ pre-release from [releases](https://github.com/TrevorBarns/luxart-vehicle-control/releases)
+1. Download the latest stable ~~pre-release~~ from [releases](https://github.com/TrevorBarns/luxart-vehicle-control/releases)
 2. Copy `RageUI` folder from 'dependencies' folder in resources folder.
 4. Copy `lux_vehcontrol_full` folder to resources folder. 
 5. Add `ensure lux_vehcontrol_full` to server.cfg.
