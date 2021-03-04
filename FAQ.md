@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-* **[Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNEMENTS?](A)**
+* **[Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNEMENTS?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ#why-is-this-vehicle-still-using-the-default-profile-even-after-i-created-a-table-in-sirens_assignements)**
     
 ## Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNEMENTS?
 
