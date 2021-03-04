@@ -3,7 +3,7 @@
 * [Setup & Configuration][setup]
 * [Controls][controls]
 * [Plugins][plugins] 
-    * [Take-Downs][takedowns]
+    * [Take-downs][takedowns]
 
 [controls]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Controls
 [install]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Installation
