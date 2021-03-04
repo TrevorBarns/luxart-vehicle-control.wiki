@@ -5,5 +5,6 @@ Plugins are an easy way to add additional functionality Luxart Vehicle Control. 
 * [Take-downs](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-downs)
 
 ## Installation
-Plugins are included with every release inside the plugins folder. Determine which plugins you would like to install and continue.
- 
+1. Enable plugin support by setting `plugins_installed` to true located in `lux_vehcontrol_full/SETTINGS.lua`.
+2. Copy the desired plugin folder from the release .zip to the PLUGINS folder.
+3. Configure the desired plugin to your liking using `/PLUGINS/XXXXX/SETTINGS.lua`. More information can be found on the desired plugins wiki page.
