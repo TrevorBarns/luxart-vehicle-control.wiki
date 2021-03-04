@@ -12,7 +12,7 @@ It works by using CFX native [DrawSpotlight(...)](https://runtime.fivem.net/doc/
     | Master-switch | `tkd_masterswitch` | Toggles if plugin is enabled. Disabling this removes it from plugin menu, stops it's functionality. | true / false| true |
     | Key | `tkd_key` | Key that activates take-downs, if tkd_combokey is depressed or disabled. | Static Control # | 74 |
     | Combokey | `tkd_combokey` | Activates tkd_key when depressed if not set to 0. | Static Control # | 21 |
-    | Default Intensity | `tkd_intensity_default` | Sets default brightness of TKD light | 0-150 | 100 |
+    | Default Intensity | `tkd_intensity_default` | Sets default brightness of take-down light | 0-150 | 100 |
     | Default Radius | `tkd_radius_default` | Sets default spread angle in reference to vehicle. | 0-90 | 50 | 
     | Default Distance | `tkd_distance_default` | Sets default max distance light is visible, brightness effected by fall-off at distance. | 0-250 | 50 |
     | Default Falloff | `tkd_falloff_default` | Sets default distance that the light begins to dim due to distance. | 0-2000 | 1000 |
