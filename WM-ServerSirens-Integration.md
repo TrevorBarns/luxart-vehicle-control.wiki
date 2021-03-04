@@ -51,8 +51,8 @@ SIRENS = {
 }
 ```
 
-* To replace tones simply change the **`String`** to the desired siren string `SIREN_XXXXX` and the **`Ref`** to "DLC_WMSIRENS_SOUNDSET". Like this: 
-    <br>⚠️ Doing so however is not recommended. Instead, consider managing the use of default tones by removing them from SIREN_ASSIGNEMENTS if so desired.
+* To replace tones simply change the **`String`** to the desired siren string `SIREN_XXXXX` and the **`Ref`** to "DLC_WMSIRENS_SOUNDSET". See example below.
+    <br>⚠️ _This is not recommended. Instead, consider managing the use of default tones by removing them from SIREN_ASSIGNEMENTS if so desired._
 ```
 SIRENS = {
 --[[1]]  { Name = "Airhorn", 	        String = "SIREN_ALFA", 	        Ref = "DLC_WMSIRENS_SOUNDSET" }, --1
