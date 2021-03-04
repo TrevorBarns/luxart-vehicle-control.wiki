@@ -21,4 +21,4 @@ The "extra_integration" plugin handles specific actions based on vehicles state 
     | Auto Brake Lights | `auto_brake_lights` | Sets brake lights and extras (if so enabled) when vehicle is stopped | true / false | true |
     | Auto Park | `auto_park` | Turns off brake lights and extras if so set by auto brake lights after a specific amount of time set in game. | true / false | true |
 
-3. Finished ✅ , configure your personal settings in game under 'Plugins/Takedowns' menu.
+3. Finished ✅ , configure your personal settings in game under 'Plugins/Extra Integrations' menu.
