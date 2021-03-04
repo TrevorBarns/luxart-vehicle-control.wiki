@@ -2,6 +2,7 @@
 * [Installation][install]
 * [Setup & Configuration][setup]
 * [Controls][controls]
+* [FAQ][faq]
 * [Plugins][plugins] 
     * [Take-downs][takedowns]
     * [Extra Integrations][ei]
@@ -12,3 +13,4 @@
 [plugins]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Plugin-Support
 [takedowns]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-Downs
 [ei]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations
+[faq]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ
