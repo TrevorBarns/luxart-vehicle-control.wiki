@@ -2,7 +2,6 @@
 * [Installation][install]
 * [Setup & Configuration][setup]
 * [Controls][controls]
----------------------------------
 * [Plugins][plugins] 
     * [Take-Downs][takedowns]
 
