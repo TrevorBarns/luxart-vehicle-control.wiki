@@ -1,0 +1,9 @@
+## Introduction
+Plugins are an easy way to add additional functionality Luxart Vehicle Control. Plugins provide the necessary files to run seamlessly with the base resource. The functionality provided in plugins can easily be integrated with main menu if you so decide, but by default are placed in a "Plugins" submenu.
+
+## Current Available Plugins
+* [Take-downs](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-downs)
+
+## Installation
+Plugins are included with every release inside the plugins folder. Determine which plugins you would like to install and continue.
+ 
