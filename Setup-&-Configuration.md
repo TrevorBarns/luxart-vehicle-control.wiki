@@ -44,7 +44,7 @@ _Example:_
 ### Configure SIREN_ASSIGNMENTS table: (SIRENS.lua)
 ```
 SIREN_ASSIGNMENTS = {
---['<gameName>'] = {tones},
+--['<gameName>'] = { <airhorn tone>, <siren tone-1>, <siren tone-2>, ... <siren tone-n> },
 ['DEFAULT'] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 }, 
 ['FIRETRUK'] = { 12, 13, 14, 11 }, 
 ['AMBULAN'] = { 1, 2, 3, 4, 11 }, 
@@ -53,6 +53,7 @@ SIREN_ASSIGNMENTS = {
 ```
 ⚠️ **The default or fallback key `['DEFAULT']` should always be present and never removed. Doing so will result in issues.**
 * It is recommended that default AI vehicles are assigned tones however, it is not required as they will fallback on DEFAULT key if non is provided.
-* In this table you can add additional vehicles for assignment using the vehicles \<gameName> as found in `vehicles.meta`.<br>
-_Example_: <br>If my addon vehicles \<gameName> is "2016 Vapid Sadler" then I would add a line `['2016 Vapid Sadler'] = { (airhorn), (siren1), (siren2), ..., (siren#) },`
-* In the example above, you can see that the first tone in the vehicles tone table tells LVC what to use as a horn, followed by a number of sirens. (_currently a minimum of 1 tone is required_)
+* In this table you can add additional vehicles for assignment using the vehicles `<gameName>` as found in `vehicles.meta`.<br>
+* Both R* and LVC however, truncate down to 11 characters. **It is important that the first 11 characters are unique.**<br>
+    * **Example**: <br>If my addon vehicles `<gameName>` is "_2008 Ford CVPI CHP_" and I have another vehicle "_2008 Ford CVPI LSPD_" both of these after truncate equate to "_2008 Ford C_" therefor LVC will not be able to differentiate these. A more appropriate name may be "_LSPDCVPI1_". Of course the naming convention is going to be highly dependent on the number of vehicles you have.   
+* In the example above, you can see that the first tone in the vehicles tone table tells LVC what to use as a horn, followed by a number of sirens. (_currently a minimum of 2 tone is required_)
