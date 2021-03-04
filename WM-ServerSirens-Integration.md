@@ -1,7 +1,7 @@
 ## Introduction
 **WM-ServerSirens** is a third party resource that allows for streaming of R* audio files from server to client. These audio files can be for various things but some people use them for sirens. More information and where to download here: [[Release] WM-ServerSirens - FiveM](https://forum.cfx.re/t/release-wm-serversirens-fivem-server-side-siren-resource-walshey-marcus/1491908)
 
-WM-ServerSirens is free for 8 tones, but for more there is a paywall. I am in no way affiliated with 'Walshey Modifications' or WM-ServerSirens.
+WM-ServerSirens is free for 8 tones, but for more there is a paywall. I am in no way affiliated with 'Walshey Modifications' or this resource.
 
 
 ***
