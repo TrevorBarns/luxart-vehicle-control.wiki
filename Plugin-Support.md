@@ -3,6 +3,7 @@ Plugins are an easy way to add additional functionality Luxart Vehicle Control. 
 
 ## Current Available Plugins
 * [Take-downs](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-downs)
+* [Extra Integrations](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations)
 
 ## Installation
 1. Enable plugin support by setting `plugins_installed` to true located in `lux_vehcontrol_full/SETTINGS.lua`.
