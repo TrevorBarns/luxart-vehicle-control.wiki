@@ -4,7 +4,7 @@ The "extra_integration" plugin handles specific actions based on vehicles state 
 **Currently Supported States/Extras:**
 | Common Name | Variable Name | Action | 
 |   :---:     |     ---       |  ---   |
-| Brake Lights | `EXTRA_ASSIGNMENTS.Brake` | Adds extra when vehicles brake pedal is depressed, removes on release. |
+| Brake Lights | `EXTRA_ASSIGNMENTS.Brake` | Toggles extra when vehicles brake pedal is depressed. |
 | Reverse Lights | `EXTRA_ASSIGNMENTS.Reverse` | Toggles extra when vehicles reverse lights are active. |
 | Take-downs | `EXTRA_ASSIGNEMENTS.Takedowns` | Toggles extra when take-downs are enabled (requires takedowns plugin) | 
 
