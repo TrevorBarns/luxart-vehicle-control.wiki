@@ -11,4 +11,4 @@
 [setup]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Setup-&-Configuration
 [plugins]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Plugin-Support
 [takedowns]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-Downs
-[ei]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations
+[Extra Integrations]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations
