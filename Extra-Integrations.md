@@ -1,8 +1,6 @@
 ### Introduction
 The "extra_integration" plugin handles specific actions based on vehicles state (braking, accelerating, reversing, stopped, etc.). The primary function is to enable LVC to add / remove vehicle extras based on these states. This allows vehicle developers to map extras to specific vehicle features like light bar brake lights, or rear emergency light reverse override.  Future states and extras may be added later. 
 
-⚠️ Enabling extra toggling functionality will result in vehicle repair on toggle. Currently, the vehicle is repaired in it's entirety, the use of a vehicle damage script can be used to can resolve issues with the vehicles health however, cosmetically will still be repaired by LVC.
-
 In addition to toggling extras, this plugin can be used to handle brake light function when stopped, automatically applying brake lights without the control needing to be held. 
 
 **Currently Supported States/Extras:**
@@ -10,7 +8,14 @@ In addition to toggling extras, this plugin can be used to handle brake light fu
 |   :---:     |     ---       |  ---   | 
 | Brake Lights | `EXTRA_ASSIGNMENTS.Brake` | Vehicle is in braking. |
 | Reverse Lights | `EXTRA_ASSIGNMENTS.Reverse` | Vehicle is in reverse. |
-| Take-downs | `EXTRA_ASSIGNEMENTS.Takedowns` | Take-downs are enabled (requires _takedowns_ plugin) | 
+| Takedowns  | `EXTRA_ASSIGNEMENTS.Takedowns` | Take-downs are enabled (requires _takedowns_ plugin). | 
+| Driver Door  | `EXTRA_ASSIGNEMENTS.DDoor` | Driver door not latched. | 
+| Passenger Door| `EXTRA_ASSIGNEMENTS.PDoor` | Passenger door not latched. | 
+| Trunk | `EXTRA_ASSIGNEMENTS.Trunk` | Trunk is not latched. | 
+| Main Siren | `EXTRA_ASSIGNEMENTS.MainSiren` | Main/Primary siren is activated. | 
+| Aux Siren | `EXTRA_ASSIGNEMENTS.AuxSiren` | Aux/Pwrcall siren is activated. | 
+| Air Horn| `EXTRA_ASSIGNEMENTS.AirHorn` | Air horn is active. | 
+| Manual Tone | `EXTRA_ASSIGNEMENTS.Manu` | Primary or Secondary Manual tone is active. | 
 
 ### Configuration
 1. Ensure that `plugins_installed` is set to true in `lux_vehcontrol_full/SETTINGS.lua`.
