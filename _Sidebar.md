@@ -1,6 +1,7 @@
 ## User Documentation
 * [Installation][install]
 * [Setup & Configuration][setup]
+    * [WM-ServerSiren Integration][wm-ss]
 * [Controls][controls]
 * [FAQ][faq]
 * [Plugins][plugins] 
@@ -14,3 +15,4 @@
 [takedowns]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-Downs
 [ei]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations
 [faq]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ
+[wm-ss]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/WM-ServerSirens-Integration
