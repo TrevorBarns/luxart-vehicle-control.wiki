@@ -24,11 +24,18 @@ In addition to toggling extras, this plugin can be used to handle brake light fu
     <br> _Example:_ 
     ```
     EXTRA_ASSIGNMENTS = {
-    [<modelName>] = { 
-		      Brake = { toggle = 1, repair = true },
-		      Reverse = { toggle = 2 },
-		      Takedowns = { add = { 5 }, remove = { 6 }, repair = true }
-		    },
+              ['DEFAULT'] = { 
+				  Brake = { toggle = 1 },
+				  Reverse = { toggle = 2 },
+				  Takedowns = { add = { 5 }, remove = { 6 }, repair = true},
+				  DDoor = { toggle = 3 },
+				  PDoor = { toggle = 4 },
+				  Trunk = { toggle = 7 },
+				  MainSiren = { toggle = 8 },
+				  AuxSiren = { toggle = 9 },
+				  AirHorn = { toggle = 10 },
+				  Manu = { toggle = 11 },
+			    	},
     }
     ```
     ### Toggle
