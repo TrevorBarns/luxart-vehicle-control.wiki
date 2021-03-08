@@ -57,3 +57,10 @@ SIREN_ASSIGNMENTS = {
 * Both R* and LVC however, truncate down to 11 characters. **It is important that the first 11 characters are unique.**<br>
     * **Example**: <br>If my addon vehicles `<gameName>` is "_2008 Ford CVPI CHP_" and I have another vehicle "_2008 Ford CVPI LSPD_" both of these after truncate equate to "_2008 Ford C_" therefor LVC will not be able to differentiate these. A more appropriate name may be "_LSPDCVPI1_". Of course the naming convention is going to be highly dependent on the number of vehicles you have.   
 * In the example above, you can see that the first tone in the vehicles tone table tells LVC what to use as a horn, followed by a number of sirens. (_currently a minimum of 2 tone is required_)
+
+***
+
+### Additional Configuration Options (advanced)
+#### Resource Convars (fxmanifest.lua)
+* `experimental` will mute experimental messages for server console.
+* `debug_mode` increases console logging for client, prints \<modelName> of vehicle if no profile was found.
