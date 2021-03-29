@@ -4,7 +4,7 @@ The "traffic_advisor" plugin is designed for extra toggling in order to activate
 ### Configuration
 1. Ensure that `plugins_installed` is set to true in `lvc/SETTINGS.lua`.
 2. Open the SETTINGS.lua located in `lvc/plugins/traffic_advisor`. Adjust settings to your liking.
-3. Now configure the EXTRA_ASSIGNMENTS table to your liking. The Extra Assignments table is very dynamic an allows for multiple set up variations. 
+3. Now configure the TA_ASSIGNMENTS table to your liking. The TA Assignments table is very dynamic an allows for multiple set up variations. 
     <br> _Example:_ 
     ```
     TA_ASSIGNMENTS = {
@@ -23,14 +23,15 @@ The "traffic_advisor" plugin is designed for extra toggling in order to activate
     An on and off key will be called on TA state change. 
 
     ### Add & Remove
-    An add and remove key will add the passed extra(s) and remove passed extras(s) based on the TAs on/off state .
-    * Single Example: `On = { add = 1, remove = 2 }`
-    * Multiple Example: `On = { add = { 1, 3 }, remove = { 2, 4 } }`
+    An add and remove key will add the passed extra(s) and remove passed extras(s) based on the TAs on/off state.
+    > ⚠️ Instead of leaving an unneeded add / remove state please use `{}` to identify as unneeded. e.g (`on = { add = 8, remove = {} }`)
+    * Single Example: `on = { add = 1, remove = 2 }`
+    * Multiple Example: `on = { add = { 1, 3 }, remove = { 2, 4 } }`
 
     ### Repair Flag
     A repair flag can optionally be added for higher poly extras. GTA will set extras of low poly items without repairing the vehicle, however for things     like spotlights, lightbars, etc. the repair flag may need to be set. By default `repair` is set to disabled, to override add `repair = true` somewhere inside the desired trigger table. This should only be needed when _adding_ extras. 
     * Examples: 
-        * `On = { toggle = 1, repair = true }`
-        * `On = { add = { 5 }, remove = { 6 }, repair = true }`
+        * `on = { add = 1, remove = {}, repair = true }`
+        * `on = { add = { 5 }, remove = { 6 }, repair = true }`
 
-3. Finished ✅ , configure your personal settings in game under 'Plugins/Extra Integrations' menu.
+3. Finished ✅
