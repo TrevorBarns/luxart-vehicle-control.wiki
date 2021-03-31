@@ -8,6 +8,8 @@ In addition to toggling extras, this plugin can be used to handle brake light fu
 |   :---:     |     ---       |  ---   | 
 | Brake Lights | `EXTRA_ASSIGNMENTS.Brake` | Vehicle is in braking. |
 | Reverse Lights | `EXTRA_ASSIGNMENTS.Reverse` | Vehicle is in reverse. |
+| Right Indicator | `EXTRA_ASSIGNMENTS.RIndicator` | Vehicles left turn signal is active. |
+| Left Indicator | `EXTRA_ASSIGNMENTS.LIndicator` | Vehicles right turn signal is active. |
 | Takedowns  | `EXTRA_ASSIGNEMENTS.Takedowns` | Take-downs are enabled (requires _takedowns_ plugin). | 
 | Driver Door  | `EXTRA_ASSIGNEMENTS.DDoor` | Driver door not latched. | 
 | Passenger Door| `EXTRA_ASSIGNEMENTS.PDoor` | Passenger door not latched. | 
