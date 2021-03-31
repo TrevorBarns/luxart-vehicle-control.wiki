@@ -1,8 +1,6 @@
 ### Configuration of SETTINGS.lua
-Open SETTINGS.lua and configure settings to your liking. Items with prefix/postfix 'default' means the end player will be able to modify/override these later. 
-
-Note: `tkd_sync_radius_default` is not changeable by end user currently.
-
+Open SETTINGS.lua and configure settings to your liking. Items with prefix/postfix 'default' means the end player will be able to modify/override these later. <br>
+⚠️ (v3.2.3) Make sure to set a community ID (community_id) as it is required.
 ***
 
 ### Configuration of SIRENS table: (SIRENS.lua)
