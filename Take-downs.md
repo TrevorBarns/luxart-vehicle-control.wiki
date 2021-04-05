@@ -18,4 +18,4 @@ It works by using CFX native [DrawSpotlight(...)](https://runtime.fivem.net/doc/
     | Default Falloff | `tkd_falloff_default` | Sets default distance that the light begins to dim due to distance. | 0-2000 | 1000 |
     | Sync Radius | `tkd_sync_radius` | Distance at which take-downs are synced to other users. ⚠️ This has extreme implications on performance, 400 or less is recommended. | 0-10500 | 400 |
     | Default High-Beam Integration | `tkd_highbeam_ integration_default` | Sets default state for high-beam integration. | 1-3 | 2 |
-3. Finished ✅ , configure your personal settings in game under 'Plugins/Takedowns' menu.
+3. Finished ✅ , configure your personal settings in game under 'PLUGINS/Takedowns' menu.
