@@ -4,8 +4,8 @@ LVCs first plugin, "takedowns" moves previously implemented take down features t
 It works by using CFX native [DrawSpotlight(...)](https://runtime.fivem.net/doc/natives/?_0xD0F64B265C8C8B33). It does not, modify any extras, but can integrate with your vehicles high-beam system to either trigger on high-beams or trigger high-beams on take-down activation.
 
 ### Configuration
-1. Ensure that `plugins_installed` is set to true in `lux_vehcontrol_full/SETTINGS.lua`.
-2. Open the SETTINGS.lua located in `lux_vehcontrol_full/plugins/takedowns`. Adjust settings to your liking.
+1. Ensure that `plugins_installed` is set to true in `lvc/SETTINGS.lua`.
+2. Open the SETTINGS.lua located in `lvc/PLUGINS/takedowns`. Adjust settings to your liking.
 
     | Common Name | Variable Name | Action | Data Constraints | Default |
     |   :---:     |   ---     |   ---      |    :---:     |  :---: | 
