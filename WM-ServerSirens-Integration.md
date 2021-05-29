@@ -40,7 +40,7 @@ SIRENS = {
 --[[13]]  { Name = "Fire Yelp", 	String = "RESIDENT_VEHICLES_SIREN_FIRETRUCK_WAIL_01", 	Ref = 0 }, --13
 --[[14]]  { Name = "Fire Yelp", 	String = "RESIDENT_VEHICLES_SIREN_FIRETRUCK_QUICK_01", 	Ref = 0 }, --14
 -- START OF WM-SERVERSIRENS --
---[[15]]  { Name = "Example Tone", 	String = "SIREN_ALFA", 	        Ref = "DLC_WMSIRENS_SOUNDSET" }, --15
+--[[15]]  { Name = "Example Tone", 	String = "SIREN_ALPHA", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --15
 --[[16]]  { Name = "Siren Bravo", 	String = "SIREN_BRAVO", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --16
 --[[17]]  { Name = "Custom C", 	        String = "SIREN_CHARLIE", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --17
 --[[18]]  { Name = "Yelp", 	        String = "SIREN_DELTA", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --18
