@@ -55,7 +55,7 @@ SIRENS = {
     <br>⚠️ _This is not recommended. Instead, consider managing the use of default tones by removing them from SIREN_ASSIGNEMENTS if so desired._
 ```
 SIRENS = {
---[[1]]  { Name = "Airhorn", 	        String = "SIREN_ALPHA", 	    Ref = "DLC_WMSIRENS_SOUNDSET" }, --1
+--[[1]]  { Name = "Airhorn", 	        String = "SIREN_ALPHA", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --1
 --[[2]]  { Name = "Wail", 	        String = "SIREN_BRAVO", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --2
 --[[3]]  { Name = "Yelp", 	        String = "SIREN_CHARLIE", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --3
 --[[4]]  { Name = "Priority", 	        String = "SIREN_DELTA", 	Ref = "DLC_WMSIRENS_SOUNDSET" }, --4
