@@ -66,6 +66,8 @@ How it works:
 3. If not found, use default profile. *e.g. ['DEFAULT']*
 
 *Example*: <br>* `['veh#'] = { ... }` will be used for vehicles with game names `veh1`, `veh2`, ..., `veh9999`, etc. where exact profile not found.
+
+**Examples and premade packs can be found here: https://github.com/TrevorBarns/luxart-vehicle-control-extras/**
  
 ***
 
