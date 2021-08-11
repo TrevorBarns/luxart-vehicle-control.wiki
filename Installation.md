@@ -8,3 +8,5 @@
 > ⚠️ (v3.2.3) Make sure your resource is named `lvc` it is required.
 
 > ⚠️ This resource utilizes [globbing](https://docs.fivem.net/docs/scripting-reference/resource-manifest/resource-manifest/#globbing) which may not be supported in some linux environments. If you need help refactoring fxmanifest to work in your Linux environment please contact me on [Discord](discord.link/LVC).
+
+> ⚠️ LVC utilizes a modified release of RageUI, please install it even if you already have an older version. This release should be backwards compatible, please report any issues and I can resolve them for you.
