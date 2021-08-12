@@ -1,3 +1,5 @@
+> ⚠️ Requires v3.2.5-beta and newer. 
+
 ### Introduction
 The 'trailer-support' plugin allows more control over trailer attributes such as door position and active extras. It also adds shortcuts which can be used to toggle multiple extras across both the towing vehicle and trailer instantly. 
 
