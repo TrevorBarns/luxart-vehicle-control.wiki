@@ -15,9 +15,9 @@ WM-ServerSirens is free for 8 tones, but for more there is a paywall. I am in no
          * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_ONE", false)`
          * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_TWO", false)` 
          * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_THREE", false)`
-         * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_FOUR", false)` 
-
-    ![](https://i.gyazo.com/b0214396124fe6a4f8f48e9b81fe4804.png)
+         * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_FOUR", false)`   
+      ![](https://i.gyazo.com/b0214396124fe6a4f8f48e9b81fe4804.png)
+     > ⚠️ Make sure you are using ASCII quotes not UTF8 quotes from CFX forum post. Correct: " vs Incorrect: “. This will result in a parsing error and many other errors as SIRENS.lua file will not be loaded.
 
 
 2. **Configuration of SIRENS table (SIRENS.lua)**
