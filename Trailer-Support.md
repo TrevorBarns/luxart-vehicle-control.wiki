@@ -3,7 +3,7 @@ The 'trailer-support' plugin allows more control over trailer attributes such as
 
 ### Configuration
 1. Ensure that `plugins_installed` is set to true in `lvc/SETTINGS.lua`.
-2. Open the SETTINGS.lua located in `lvc/PLUGINS/trailer_support`. Adjust settings to your liking.
+2. Open the SETTINGS.lua located in `lvc/PLUGINS/trailer_support`.
 3. Now configure the TRAILERS table to your liking. 
 
 _Example:_ 'cfrladtcab' is the cab of a tiller fire truck, aka the tow vehicle.
@@ -20,5 +20,13 @@ TRAILERS = {
          }
 }
 ```
+### Parameters
+* **Name:** The first item in a shortcut table is the shortcut name field, this is what will show up as the name of the menu button in game. Try to limit this to a few words as it may otherwise not fit in the menu. 
+
+* **Trailer Flag:** The trailer flag is included in each shortcut subtable and identifies if the extra ID passed is on the trailer or cab/truck. 
+
+* **Extra ID:** The extra ID intended to be toggled. This currently only allows a single extra ID, in the future it may allow for more. 
+
+* **State:** Should the extra be on or off when toggled. This ensures that regardless of the vehicle spawn state or current extra state LVC will track and toggle extras.
 
 3. Finished ✅ , test it out in game under the 'PLUGINS/Trailer Support' menu. 
