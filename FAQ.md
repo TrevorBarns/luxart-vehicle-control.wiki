@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 * **[Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNEMENTS?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ#why-is-this-vehicle-still-using-the-default-profile-even-after-i-created-a-table-in-sirens_assignements)**
-    
+* **[How can I change the default HUD location for my server?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ/_edit#how-can-i-change-the-default-hud-location-for-my-server)**
+   
 ## Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNEMENTS?
 
 The most likely cause for this is the use of an incorrect key in SIREN_ASSIGNEMENTS. The key in siren assignments needs to align with the vehicles `<gameName>` as found in `vehicles.meta`. The keys first 11 characters also need to be unique due to base game limitations.
@@ -9,3 +10,27 @@ To verify this look at these two methods:
 * **In game using LVC**: Enter the car in questions, navigate to 'Storage Management'. The description of the 'Save Profile' button will read "Using DEFAULT profile for "_\<gameName>_". Ensure this matches identically (case-sensitive) to the key as outlined in SIREN_ASSIGNMENTS. 
 
 * **Out of game using `vehicles.meta`**: Locate the `vehicles.meta` file and verify that the vehicle in questions `<gameName>XXXXXXXX</gameName>` = ['XXXXXXXX'] in SIREN_ASSIGNMENTS.
+
+## How can I change the default HUD location for my server?
+
+All HUD related functions/code is located in the UI folder. The default position of the HUD is set in `UI/html/style.css`. 
+```
+#sirenbox {
+	display: none;
+	position: absolute;
+	overflow: hidden;
+	width: 602px;
+	height: 161px;
+	left: 0%;
+	top: 68%;
+	transform-origin: left top;
+	transform: scale(0.6);
+	background-image: url("../textures/background.png");
+}
+```
+**The relevant attributes are: _left_, _top_, and _transform-origin_.**
+* _left_ determines how far in percentage of the screen resolution should the HUD be placed from the left edge.
+* _top_ determines how far down from the top the HUD should be placed. 
+* _transform-origin_ attribute determines which way the HUD should expand on size adjustment. For a bottom right aligned HUD you would want the transform-origin to be `right bottom`. This ensures that the HUD does not expand outside of the screen space.  
+
+
