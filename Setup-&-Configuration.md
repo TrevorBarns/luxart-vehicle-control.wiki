@@ -50,7 +50,6 @@ SIREN_ASSIGNMENTS = {
 }
 ```
 ⚠️ **The default or fallback key `['DEFAULT']` should always be present and never removed. Doing so will result in issues.**
-* It is recommended that default AI vehicles are assigned tones however, it is not required as they will fallback on DEFAULT key if non is provided.
 * In this table you can add additional vehicles for assignment using the vehicles `<gameName>` exactly as found in `vehicles.meta`. **It is case sensitive**.<br>
 * Both R* and LVC however, truncate down to 11 characters. **It is important that the first 11 characters are unique.**<br>
     * **Example**: <br>If my addon vehicles `<gameName>` is "_2008 Ford CVPI CHP_" and I have another vehicle "_2008 Ford CVPI LSPD_" both of these after truncate equate to "_2008 Ford C_" therefor LVC will not be able to differentiate these. A more appropriate name may be "_LSPDCVPI1_". Of course the naming convention is going to be highly dependent on the number of vehicles you have.   
