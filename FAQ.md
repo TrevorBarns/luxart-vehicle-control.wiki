@@ -1,8 +1,8 @@
 # Frequently Asked Questions
-* **[Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNEMENTS?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ#why-is-this-vehicle-still-using-the-default-profile-even-after-i-created-a-table-in-sirens_assignements)**
+* **[Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNMENTS?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ#why-is-this-vehicle-still-using-the-default-profile-even-after-i-created-a-table-in-sirens_assignements)**
 * **[How can I change the default HUD location for my server?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ/_edit#how-can-i-change-the-default-hud-location-for-my-server)**
    
-## Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNEMENTS?
+## Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNMENTS?
 
 The most likely cause for this is the use of an incorrect key in SIREN_ASSIGNEMENTS. The key in siren assignments needs to align with the vehicles `<gameName>` as found in `vehicles.meta`. The keys first 11 characters also need to be unique due to base game limitations.
 
