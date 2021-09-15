@@ -5,6 +5,7 @@ Open SETTINGS.lua and configure settings to your liking. Items with prefix/postf
 A community ID is required for version 3.2.3 and later. This unique set of characters for your community will be used for profile saving.
 
 * The ID should be 4-6 alphanumerical characters however, more should work within reason. 
+* Spaces are not allowed and will not work, dashes can be used instead.
 * Some examples may be your servers abbreviation, name, etc. 
     * **Examples:**<br>`'LCPS'`, `'LCPSR'`, `'SARP'`, `'LSDOJ'`, `'JakesRP'`, etc.
 * The purpose of this string is to differentiate the client side saves between servers. Since it is possible (and likely) that servers may use the same profile names, but different profile siren assignments. 
