@@ -82,4 +82,6 @@ How it works:
 ### Additional Configuration Options (advanced)
 #### Resource Convars (fxmanifest.lua)
 * `experimental` will mute experimental messages for server console.
-* `debug_mode` increases console logging for client, prints \<modelName> of vehicle if no profile was found.
+* `debug_mode` increases console logging for client, prints \<gameName> of vehicle if no profile was found.
+
+Toggling these require the `refresh` command to be ran first, then restart the resource for changes to take effect.
