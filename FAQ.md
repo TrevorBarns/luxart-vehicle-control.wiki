@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 * **[Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNMENTS?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ#why-is-this-vehicle-still-using-the-default-profile-even-after-i-created-a-table-in-sirens_assignments)**
 * **[How can I change the default HUD location for my server?](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ/_edit#how-can-i-change-the-default-hud-location-for-my-server)**
+* **[How do I fix "SCRIPT ERROR: @lvc/UTIL/cl_utils.lua:XX bad argument #1 to 'pairs' (table expected, got nil)"? ](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ#how-do-i-fix-script-error-lvcutilcl_utilsluaxx-bad-argument-1-to-pairs-table-expected-got-nil)**
    
 ## Why is this vehicle still using the default profile even after I created a table in SIRENS_ASSIGNMENTS?
 
