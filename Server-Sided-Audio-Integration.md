@@ -10,65 +10,67 @@ Provides 8 tones for free, but for more there is a paywall. More information and
 ***
 
 ## How to Integrate: 
-1. **Request Audio Bank**
-<br>First we need to request the audio bank to ensure the sounds are loaded. We can place this line above the SIRENS table near line #32. We only need to request the audio banks we intend on using.
-     * **Server-Sided-Sounds-and-Sirens:**<br>Below are the audio banks supported by SAS, starting with the 16 tone ETC bank then alphabetically all 6 tone banks.
-       ```lua
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_ETC", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCFD_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCFD_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCSO_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCSO_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_DPPD_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_DPPD_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_FIB_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_FIB_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSCOFD_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSCOFD_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSFD_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSFD_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSIA_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSIA_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPD_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPD_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPP_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPP_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSSD_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSSD_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_NOOSE_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_NOOSE_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_RHPD_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_RHPD_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAHP_BIKE", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAHP_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAHP_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAMS_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAMS_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SANFIRE_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SANFIRE_OLD", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_USFS_NEW", false)
-       RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_USFS_OLD", false)
-       ```
-    * **WM-ServerSirens**:
-        * Free: 
-           ```lua
-           RequestScriptAudioBank("DLC_WMSIRENS\\SIRENPACK_ONE", false)
-           ```     
-        * Paid: 
-           ```lua
-           RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_ONE", false)
-           RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_TWO", false)
-           RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_THREE", false)
-           RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_FOUR", false)
-           ``` 
-   _Example:_<br>
-   ![](https://i.gyazo.com/b0214396124fe6a4f8f48e9b81fe4804.png)
-   > ⚠️ Make sure you are using ASCII quotes not UTF8 quotes from CFX forum post. Correct: " vs Incorrect: “. This will result in a parsing error and many other errors as SIRENS.lua file will not be loaded.
+### 1. Request Audio Bank:
+First we need to request the audio bank, this loads the audio for the client prior to use. We can place these lines anywhere in SIRENS.lua.
+ * **Server-Sided-Sounds-and-Sirens:**<br>Below are the audio banks supported by SAS. _You only need to request audio banks you intend to use._ All audio banks below support 6 tones each, besides the last one, OISS_SSA_VEHAUD_ETC, which supports 16 tones.
+    ```lua
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPD_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPD_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSSD_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSSD_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCSO_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCSO_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAHP_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAHP_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAHP_BIKE", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_NOOSE_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_NOOSE_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_FIB_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_FIB_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_RHPD_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_RHPD_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_DPPD_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_DPPD_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSIA_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSIA_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPP_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPP_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSFD_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSFD_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSCOFD_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSCOFD_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCFD_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCFD_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SANFIRE_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SANFIRE_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAMS_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_SAMS_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_USFS_NEW", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_USFS_OLD", false)
+    RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_ETC", false)
+    ```       
+ * **WM-ServerSirens**:
+   * Free: 
+     ```lua
+     RequestScriptAudioBank("DLC_WMSIRENS\\SIRENPACK_ONE", false)
+     ```     
+   * Paid: 
+     ```lua
+     RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_ONE", false)
+     RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_TWO", false)
+     RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_THREE", false)
+     RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_FOUR", false)
+     ``` 
+ _Example:_<br>
+ ![](https://i.gyazo.com/b0214396124fe6a4f8f48e9b81fe4804.png)
+ > ⚠️ Make sure you are using ASCII quotes not UTF8 quotes from CFX forum post. Correct: " vs Incorrect: “. This will result in a parsing error and many other errors as SIRENS.lua file will not be loaded.
 
 
-2. **Configuration of SIRENS table (SIRENS.lua)**
-<br>In this table you have the option to add additional tones or replace existing tones. 
-    * To add additional tones copy & paste additional lines into the SIRENS table. Take note of the incrementing numbers, they are the siren IDs and we will need them to assign sirens later.
+#### 2. Configuration of SIRENS table (SIRENS.lua)
+Now that we have told GTA V to load the requested audio banks from Step 1, we now need to create the specific tones. 
+  * To add additional tones copy & paste additional lines into the SIRENS table. 
+    * Take note of the incrementing numbers, they are the siren IDs and we will need them to assign sirens later. These are not generated so you may have to manually renumber lines. 
+    * You can change the name to your desired siren name such as 'Wail', 'Yelp', '295-Wail', 'FSS-Rumbler'. See: [Setup & Configuration - Wiki](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Setup-&-Configuration#configuration-of-sirens-table-sirenslua) for more information.
         <details>
         <summary><b>Server-Side-Sirens-and-Sounds Example</b> <i>(click to expand)</i></summary>
         
@@ -340,6 +342,6 @@ Provides 8 tones for free, but for more there is a paywall. More information and
         ```
         </details>
 
-    * To replace tones change the **`String`** to the desired siren string `SIREN_XXXX` or `OISS_SSA_XXXX` and the **`Ref`** to `DLC_WMSIRENS_SOUNDSET` or `OISS_SSA_VEHAUD_XXXX`. 
+  * To replace tones change the **`String`** to the desired siren string `SIREN_XXXX` or `OISS_SSA_XXXX` and the **`Ref`** to `DLC_WMSIRENS_SOUNDSET` or `OISS_SSA_VEHAUD_XXXX`. 
     <br>⚠️ _This is not recommended. Instead, consider managing the use of default tones by removing them from SIREN_ASSIGNEMENTS if so desired._
 
