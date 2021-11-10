@@ -66,7 +66,7 @@ First we need to request the audio bank, this loads the audio for the client pri
  > ⚠️ Make sure you are using ASCII quotes not UTF8 quotes from CFX forum post. Correct: " vs Incorrect: “. This will result in a parsing error and many other errors as SIRENS.lua file will not be loaded.
 
 
-#### 2. Configuration of SIRENS table (SIRENS.lua)
+### 2. Configuration of SIRENS table (SIRENS.lua)
 Now that we have told GTA V to load the requested audio banks from Step 1, we now need to create the specific tones. 
   * To add additional tones copy & paste additional lines into the SIRENS table. 
     * Take note of the incrementing numbers, they are the siren IDs and we will need them to assign sirens later. These are not generated so you may have to manually renumber lines. 
