@@ -12,13 +12,17 @@ Provides 8 tones for free, but for more there is a paywall. More information and
 ## How to Integrate: 
 1. **Request Audio Bank**
 <br>First we need to request the audio bank to ensure the sounds are loaded. We can place this line above the SIRENS table near line #32.
-    * Free Version: 
-         * `RequestScriptAudioBank("DLC_WMSIRENS\\SIRENPACK_ONE", false)`     
-    * Paid Version: 
-         * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_ONE", false)`
-         * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_TWO", false)` 
-         * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_THREE", false)`
-         * `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_FOUR", false)`   
+     * Server-Sided-Sounds-and-Sirens:
+        * `RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCSO_NEW", false)`     
+        * `RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCFD_OLD", false)`
+        * ... (too many to list take `"DLC_SERVERSIDEAUDIO\\" + OAC name in caps`
+        * `RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_USFS_OLD", false)`   
+    * WM-ServerSirens:
+        * Free: `RequestScriptAudioBank("DLC_WMSIRENS\\SIRENPACK_ONE", false)`     
+        * Paid: `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_ONE", false)`
+        * Paid: `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_TWO", false)` 
+        * Paid: `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_THREE", false)`
+        * Paid: `RequestScriptAudioBank("DLC_WALSHEY\\SIRENPACK_FOUR", false)`   
       ![](https://i.gyazo.com/b0214396124fe6a4f8f48e9b81fe4804.png)
      > ⚠️ Make sure you are using ASCII quotes not UTF8 quotes from CFX forum post. Correct: " vs Incorrect: “. This will result in a parsing error and many other errors as SIRENS.lua file will not be loaded.
 
