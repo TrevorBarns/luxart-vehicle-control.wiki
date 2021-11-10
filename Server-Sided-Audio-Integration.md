@@ -1,10 +1,12 @@
 ## Introduction
-**WM-ServerSirens** is a third party resource that allows for streaming of R* audio files from server to client. These audio files can be for various things but some people use them for sirens. More information and where to download here: [[Release] WM-ServerSirens - FiveM](https://forum.cfx.re/t/release-wm-serversirens-fivem-server-side-siren-resource-walshey-marcus/1491908)
+Below are two third-party resources that allow for streaming of R* audio files from server to client. These audio files can be for various things but some people use them for sirens. 
 
-WM-ServerSirens is free for 8 tones, but for more there is a paywall. I am in no way affiliated with 'Walshey Modifications' or this resource.
+* **Server-Sided-Sounds-and-Sirens (S<sup>4</sup>)**<br>
+Supports up to 214 tones for FREE. More information and where to download here: [[Release] Server-Sided-Sounds-and-Sirens - GitHub](https://github.com/fk-1997/Server-Sided-Sounds-and-Sirens). I am in no way affiliated with this resource or its creator. More wiki updates to follow. 
 
-**Server-Sided-Sounds-and-Sirens**
-Check out: https://github.com/fk-1997/Server-Sided-Sounds-and-Sirens a free server sided audio streaming resource that can stream up to 214 different audio files. More wiki updates to follow.
+* **WM-ServerSirens (WM-SS)** <br>
+Provides 8 tones for free, but for more there is a paywall. More information and where to download here: [[Release] WM-ServerSirens - FiveM](https://forum.cfx.re/t/release-wm-serversirens-fivem-server-side-siren-resource-walshey-marcus/1491908). I am in no way affiliated with 'Walshey Modifications' or this resource.
+
 ***
 
 ## How to Integrate: 
