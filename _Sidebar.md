@@ -1,7 +1,7 @@
 ## User Documentation
 * [Installation][install]
 * [Setup & Configuration][setup]
-    * [WM-ServerSiren Integration][wm-ss]
+    * [Server Sided Audio Integration][serversidedaudio]
 * [Controls][controls]
 * [FAQ][faq]
 * [Plugins][plugins] 
@@ -19,4 +19,4 @@
 [ta]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Traffic-Advisor
 [ts]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Trailer-Support
 [faq]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ
-[wm-ss]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/WM-ServerSirens-Integration
+[serversidedaudio]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Server-Sided-Audio-Integration
