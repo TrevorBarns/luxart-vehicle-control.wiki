@@ -15,7 +15,7 @@ Provides 8 tones for free, but for more there is a paywall. More information and
      * Server-Sided-Sounds-and-Sirens:
         * `RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCSO_NEW", false)`     
         * `RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_BCFD_OLD", false)`
-        * ... (too many to list take `"DLC_SERVERSIDEAUDIO\\" + OAC name in caps`
+        * ... (too many to list take `"DLC_SERVERSIDEAUDIO\\<OAC name in caps>"`
         * `RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_USFS_OLD", false)`   
     * WM-ServerSirens:
         * Free: `RequestScriptAudioBank("DLC_WMSIRENS\\SIRENPACK_ONE", false)`     
