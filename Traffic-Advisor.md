@@ -10,7 +10,7 @@ The "traffic_advisor" plugin is designed for extra toggling in order to activate
     ```
     TA_ASSIGNMENTS = {
       ['DEFAULT'] = { },
-      ['<gameName>'] = { 	lightbar = 3, 
+      ['gameName'] = { 	lightbar = 3, 
 				left = { on = { add = 8, remove = 7, repair = true }, off = { add = {}, remove = { 7, 8 } } }, 
 				right = { on = { add = 7, remove = 8, repair = true }, off = { add = {}, remove = { 7, 8 } } }, 
 				middle = { on = { add = { 7, 8 }, remove = {}, repair = true }, off = { add = {}, remove = { 7, 8 } } }, 
