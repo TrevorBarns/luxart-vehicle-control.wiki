@@ -20,8 +20,8 @@ In addition to toggling extras, this plugin can be used to handle brake light fu
 | Manual Tone | `EXTRA_ASSIGNEMENTS.Manu` | Primary or Secondary Manual tone is active. | 
 
 ### Configuration
-1. Ensure that `plugins_installed` is set to true in `lux_vehcontrol_full/SETTINGS.lua`.
-2. Open the SETTINGS.lua located in `lux_vehcontrol_full/plugins/takedowns`. Adjust settings to your liking.
+1. Ensure that `plugins_installed` is set to true in `lvc/SETTINGS.lua`.
+2. Open the SETTINGS.lua located in `lvc/plugins/extra_integration`. Adjust settings to your liking.
 3. Now configure the EXTRA_ASSIGNMENTS table to your liking. The Extra Assignments table is very dynamic an allows for multiple set up variations. 
     <br> _Example:_ 
     ```
