@@ -1,3 +1,5 @@
+> ⚠️ Notice: some features explained below are unreleased. Coming soon v3.2.7 (beta) and on. 
+
 ### Introduction
 The "extra_controls" plugin handles specific extra toggling on demand using key bindings. The allows players the ability to toggle spotlights, light cuts, scene lights conveniently without navigating through existing menus. Controls can be set by default or left disabled, if `allow_custom_controls` is set to true, players can change each control combo and key in game through LVC menu.
 
