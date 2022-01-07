@@ -1,3 +1,5 @@
+> ⚠️ Notice: The information below outlines instructions for **EI Version 1.1** after. To see old instructions click here: [EI Version 1.0.0 Wiki](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations-Old/)
+
 ### Introduction
 The "extra_integration" plugin handles specific actions based on vehicles state (braking, accelerating, reversing, stopped, etc.). The primary function is to enable LVC to add / remove vehicle extras based on these states. This allows vehicle developers to map extras to specific vehicle features like light bar brake lights, or rear emergency light reverse override.  Future states and extras may be added later. 
 
