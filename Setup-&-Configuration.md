@@ -80,7 +80,7 @@ SIREN_ASSIGNMENTS = {
 * In this table you can add additional vehicles for assignment using the vehicles `<gameName>` exactly as found in `vehicles.meta`. **It is case sensitive**.<br>
 * Both R* and LVC however, truncate down to 11 characters. **It is important that the first 11 characters are unique.**<br>
     * **Example**: <br>If my addon vehicles `<gameName>` is "_2008 Ford CVPI CHP_" and I have another vehicle "_2008 Ford CVPI LSPD_" both of these after truncate equate to "_2008 Ford C_" therefor LVC will not be able to differentiate these. A more appropriate name may be "_LSPDCVPI1_". Of course the naming convention is going to be highly dependent on the number of vehicles you have.   
-* In the example above, you can see that the first tone in the vehicles tone table tells LVC what to use as a horn, followed by a number of sirens. (_currently a minimum of 2 tone is required_)
+* In the example above, you can see that the first tone in the vehicles tone table tells LVC what to use as a horn, followed by a number of sirens. 
 
 #### Wildcards (v3.2.3)
 Supported Wildcards:
