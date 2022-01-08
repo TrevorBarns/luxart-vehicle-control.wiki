@@ -82,14 +82,15 @@ SIREN_ASSIGNMENTS = {
     * **Example**: <br>If my addon vehicles `<gameName>` is "_2008 Ford CVPI CHP_" and I have another vehicle "_2008 Ford CVPI LSPD_" both of these after truncate equate to "_2008 Ford C_" therefor LVC will not be able to differentiate these. A more appropriate name may be "_LSPDCVPI1_". Of course the naming convention is going to be highly dependent on the number of vehicles you have.   
 * In the example above, you can see that the first tone in the vehicles tone table tells LVC what to use as a horn, followed by a number of sirens. 
 
-#### Wildcards (v3.2.3)
+#### Wildcards 
 Supported Wildcards:
-* `#` represents 1 or more digits. 
+* `#` represents 1 or more digits.
 
 How it works:
-1. LVC checks for vehicle profile matching game name. *e.g.['veh1']*
-2. If not found, attempts wildcard search, meaning wildcards will be used *secondary* to custom profiles. *e.g. ['veh#']*
-3. If not found, use default profile. *e.g. ['DEFAULT']*
+1. LVC checks for vehicle profile matching game name. *e.g.* `['2008fpiu1']`
+2. If not found, attempts wildcard search, meaning wildcards will be used *secondary* to custom profiles. *e.g.* `['2008fpiu#']`
+3. If not found, attempts a less specific wildcard search, leading and trailing numbers. *e.g.* `['#fpiu#']` *(v3.2.7)*
+3. If not found, use default profile. *e.g.* `['DEFAULT']`
 
 *Example*: <br>* `['veh#'] = { ... }` will be used for vehicles with game names `veh1`, `veh2`, ..., `veh9999`, etc. where exact profile not found.
 
