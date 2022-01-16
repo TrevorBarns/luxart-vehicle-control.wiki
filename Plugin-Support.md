@@ -4,6 +4,7 @@ Plugins are an easy way to add additional functionality Luxart Vehicle Control. 
 ## Current Available Plugins
 * [Take-downs](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-downs)
 * [Extra Integrations](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations)
+* [Extra Controls](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Controls)
 * [Traffic Advisor](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Traffic-Advisor)
 * [Trailer Support](https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Trailer-Support)
 
