@@ -345,4 +345,8 @@ Now that we have told GTA V to load the requested audio banks from Step 1, we no
 
   * To replace tones change the **`String`** to the desired siren string `SIREN_XXXX` or `OISS_SSA_XXXX` and the **`Ref`** to `DLC_WMSIRENS_SOUNDSET` or `OISS_SSA_VEHAUD_XXXX`. 
     <br>⚠️ _This is not recommended. Instead, consider managing the use of default tones by removing them from SIREN_ASSIGNEMENTS if so desired._
-
+***
+### Troubleshooting
+First, to determine if it is a LVC or AWC issue use the [Server Side Audio Tester](https://github.com/TrevorBarns/Server-Side-Audio-Tester), follow readme on configuration.
+* If it works in SSAT then it is an LVC configuration error, verify your audio banks, strings, and refs for typos.
+* If it does not work in SSAT, it is likely your AWC is corrupt, too large, or has a tone that is too large. Try "balancing" tone sizes across multiple AWCs use empty wav files to fill empty tone slots.
