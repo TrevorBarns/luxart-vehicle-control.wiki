@@ -12,6 +12,7 @@ Provides 8 tones for free, but for more there is a paywall. More information and
 ## How to Integrate: 
 ### 1. Request Audio Bank:
 First we need to request the audio bank, this loads the audio for the client prior to use. We can place these lines anywhere in SIRENS.lua.
+ > ⚠️ Currently only 7 audio banks are supported. We are not sure why, seems like a CFX limitation.
  * **Server-Sided-Sounds-and-Sirens:**<br>Below are the audio banks supported by SAS. _You only need to request audio banks you intend to use._ All audio banks below support 6 tones each, besides the last one, OISS_SSA_VEHAUD_ETC, which supports 16 tones.
     ```lua
     RequestScriptAudioBank("DLC_SERVERSIDEAUDIO\\OISS_SSA_VEHAUD_LSPD_NEW", false)
