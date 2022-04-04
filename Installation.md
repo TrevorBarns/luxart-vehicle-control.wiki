@@ -1,5 +1,5 @@
 ## Resource Installation
-1. Download the latest stable release from [releases](https://github.com/TrevorBarns/luxart-vehicle-control/releases)
+1. Download the latest stable release `Luxart.Vehicle.Control.vX.X.X.zip` (not source code) from [releases](https://github.com/TrevorBarns/luxart-vehicle-control/releases)
 2. Copy `RageUI` folder from 'dependencies' folder in resources folder.
 4. Copy `lvc` folder to resources folder.
 5. Add `ensure lvc` to server.cfg.
