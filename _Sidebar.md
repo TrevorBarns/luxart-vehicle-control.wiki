@@ -1,5 +1,5 @@
 ## User Documentation
-* [Installation][install]
+* [Installation][home]
 * [Setup & Configuration][setup]
     * [Server Sided Audio Integration][serversidedaudio]
 * [Controls][controls]
