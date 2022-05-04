@@ -12,7 +12,7 @@
     * [Trailer Support][ts]
 
 [controls]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Controls
-[install]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Installation
+[home]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Home
 [setup]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Setup-&-Configuration
 [plugins]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Plugin-Support
 [takedowns]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-Downs
