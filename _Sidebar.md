@@ -1,24 +1,4 @@
 ## User Documentation
-* [Installation][home]
-* [Setup & Configuration][setup]
-    * [Server Sided Audio Integration][serversidedaudio]
-* [Controls][controls]
-* [FAQ][faq]
-* [Plugins][plugins] 
-    * [Take-downs][takedowns]
-    * [Extra Controls][ec]
-    * [Extra Integrations][ei]
-    * [Traffic Advisor][ta]
-    * [Trailer Support][ts]
+* [We've Moved][home]
 
-[controls]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Controls
 [home]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Home
-[setup]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Setup-&-Configuration
-[plugins]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Plugin-Support
-[takedowns]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Take-Downs
-[ei]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Integrations
-[ec]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Extra-Controls
-[ta]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Traffic-Advisor
-[ts]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Trailer-Support
-[faq]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/FAQ
-[serversidedaudio]: https://github.com/TrevorBarns/luxart-vehicle-control/wiki/Server-Sided-Audio-Integration
